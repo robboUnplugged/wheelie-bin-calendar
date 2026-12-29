@@ -1,134 +1,164 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Wheelie Bin Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bin Collections
+X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261223
-SUMMARY:Bin collection – Paper, card and cardboard
-BEGIN:VALARM
-TRIGGER:-PT18H
-ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Paper, card and cardboard
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
+UID:bin-20261231-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270107-glass-cans-plastic-and-cartons@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270107
-SUMMARY:Bin collection – Glass, cans, plastic and cartons
+DTEND;VALUE=DATE:20270108
+SUMMARY:Bin collection – Glass\, cans\, plastic and cartons
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Glass, cans, plastic and cartons
+DESCRIPTION:Bin collection tomorrow – Glass\, cans\, plastic and cartons
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270113-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270120-paper-card-and-cardboard@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270120
-SUMMARY:Bin collection – Paper, card and cardboard
+DTEND;VALUE=DATE:20270121
+SUMMARY:Bin collection – Paper\, card and cardboard
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Paper, card and cardboard
+DESCRIPTION:Bin collection tomorrow – Paper\, card and cardboard
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270127-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270203-glass-cans-plastic-and-cartons@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270203
-SUMMARY:Bin collection – Glass, cans, plastic and cartons
+DTEND;VALUE=DATE:20270204
+SUMMARY:Bin collection – Glass\, cans\, plastic and cartons
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Glass, cans, plastic and cartons
+DESCRIPTION:Bin collection tomorrow – Glass\, cans\, plastic and cartons
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270210-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270217-paper-card-and-cardboard@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270217
-SUMMARY:Bin collection – Paper, card and cardboard
+DTEND;VALUE=DATE:20270218
+SUMMARY:Bin collection – Paper\, card and cardboard
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Paper, card and cardboard
+DESCRIPTION:Bin collection tomorrow – Paper\, card and cardboard
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270224-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270303-glass-cans-plastic-and-cartons@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270303
-SUMMARY:Bin collection – Glass, cans, plastic and cartons
+DTEND;VALUE=DATE:20270304
+SUMMARY:Bin collection – Glass\, cans\, plastic and cartons
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Glass, cans, plastic and cartons
+DESCRIPTION:Bin collection tomorrow – Glass\, cans\, plastic and cartons
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270310-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
 SUMMARY:Bin collection – Household waste
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
 DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bin-20270317-paper-card-and-cardboard@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
 DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270317
-SUMMARY:Bin collection – Paper, card and cardboard
+DTEND;VALUE=DATE:20270318
+SUMMARY:Bin collection – Paper\, card and cardboard
 BEGIN:VALARM
-TRIGGER:-PT18H
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:Bin collection tomorrow – Paper, card and cardboard
+DESCRIPTION:Bin collection tomorrow – Paper\, card and cardboard
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bin-20270324-household-waste@wheelie-bin-calendar
+DTSTAMP:20261229T152212Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Bin collection – Household waste
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:Bin collection tomorrow – Household waste
 END:VALARM
 END:VEVENT
 END:VCALENDAR
