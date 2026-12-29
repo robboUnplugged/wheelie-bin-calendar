@@ -1,4 +1,3 @@
-
 <#
 .SYNOPSIS
 Generates an iCal (.ics) file for bin collection dates.
