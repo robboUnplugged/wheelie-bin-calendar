@@ -2,12 +2,22 @@ name: Update Wheelie Bin Calendar
 
 on:
   schedule:
-    - cron: '0 6 1 * *'   # runs at 06:00, on day 1 of the month
-  workflow_dispatch:        # allows manual run
+    - cron: '15 4 * * *'   # runs daily at 04:15 UTC
+  workflow_dispatch:       # allows manual run
+
+# Allow calendar updates to be committed
+permissions:
+  contents: write
+
+# Prevent overlapping workflow runs
+concurrency:
+  group: wheelie-bin-calendar
+  cancel-in-progress: false
 
 jobs:
   update-calendar:
     runs-on: windows-latest
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repo
@@ -20,9 +30,32 @@ jobs:
         run: ./Get-WheelieBinCalendar.ps1
 
       - name: Commit updated calendar
+        shell: pwsh
         run: |
           git config user.name "wheelie-bin-bot"
           git config user.email "actions@github.com"
+
           git add bins.ics
-          git commit -m "Update bin calendar" || echo "No changes"
+
+          git diff --cached --quiet
+
+          if ($LASTEXITCODE -eq 0) {
+              Write-Host "No calendar changes detected."
+              exit 0
+          }
+
+          if ($LASTEXITCODE -ne 1) {
+              throw "Failed to compare calendar changes."
+          }
+
+          git commit -m "Update bin calendar"
+
+          if ($LASTEXITCODE -ne 0) {
+              throw "Git commit failed."
+          }
+
           git push
+
+          if ($LASTEXITCODE -ne 0) {
+              throw "Git push failed."
+          }
